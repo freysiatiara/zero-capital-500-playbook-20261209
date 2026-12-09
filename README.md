@@ -1,4 +1,4 @@
-# The 72-Hour Zero-Capital $500 Playbook
+# zero-capital-500-playbook-20261209
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4
 
